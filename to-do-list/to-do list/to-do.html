@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>to do list</title>
+
+    <link rel="stylesheet" href="to-do.css">
+</head>
+<body>
+   <div class="body_highlight">
+<div class="container">
+   <input type="text" id="tod" placeholder="My todo list" >
+ <input type="date" id="dat" >
+  <button onclick="myFunc()" >add</button>
+   </div>
+   <div class="we"></div>
+   </div>
+    
+
+<script>
+
+const end =[];
+myLoop()
+
+function myFunc() {
+   todo = tod.value;
+   date = dat.value;
+  end.push( ` <div class="iContainer"> <div>${todo}</div><div> ${date} </div> </div>` );
+myLoop();
+tod.value='';
+dat.value='';
+}
+
+  function myLoop() {
+   result = '';
+ for (let i = 0; i < end.length; i++) {
+    const element = end[i] ;
+    html = `<p> <div class="tcontainer"> ${element} <button onclick="end.splice(${i},1);myLoop() " >delete</button></div> <p/>`;
+        result+=html;} 
+        document.querySelector('.we').innerHTML = result
+        console.log(result)
+}
+
+localStorage.setItem(resi,result)
+js
+</script>
+</body>
+
+</html>

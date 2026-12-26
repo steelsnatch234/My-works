@@ -1,0 +1,20 @@
+*{margin: 0px;padding: 0px;box-sizing:content-box; align-content: center;}
+
+body{background:linear-gradient(rgba(6, 1, 1, 0.868),        #201e15 , rgba(23, 17, 6, 0.867)); background-size: cover;size: 100%; }
+
+.body_highlight{background: radial-gradient(rgb(154, 174, 89),rgba(141, 190, 85, 0.788),rgba(162, 121, 43, 0.879),rgb(26, 66, 26)); background-repeat: no-repeat; background-size: 100%; margin-top: 30vh; margin-right: 1vw;margin-left: 1vw;}
+
+.container{display:grid ; gap: 4vw; grid-auto-flow: column; padding: 1vw; grid-template-rows: 8vw; grid-template-columns:  35vw 35vw 20vw; 
+}
+
+.iContainer{display:grid; align-content: center; grid-auto-flow:column ; padding:1vw;  grid-template-columns: 35vw 35vw ; }
+
+.tcontainer{display: grid; grid-auto-flow: column; gap: 6vw; grid-template-rows: 8vw; padding-left: vw; background-color: aquamarine; margin-bottom: 1vh; margin-left: 1vw;}
+
+div,input{text-align: center; border-radius: 8px; font-weight: bolder; font-size: 2vw;}
+
+button{border-radius: 10px;
+    width: 18vw;
+    font-weight: bolder;
+    font-size: 2vw;
+    background: radial-gradient(rgba(148, 139, 76, 0.8), rgba(169, 115, 54, 0.915), rgb(94, 90, 32));}
