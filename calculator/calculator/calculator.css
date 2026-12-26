@@ -1,0 +1,24 @@
+
+body{text-align: center;
+background-color: black;
+font-size: 5vh;}
+{width: 40%;}
+.outpt{
+    font-weight: bolder;
+    width: 78vw; height: 10vh; background:radial-gradient(rgb(184, 182, 182), rgb(170, 158, 158), rgb(109, 119, 120)); border-radius: 10px;
+margin-bottom: 1vh;
+margin-top: 10vh;}
+button{font-weight: bold;
+    font-size: 5vh;
+    text-align: center;
+    width: 30%;
+height: 12vh;
+background: linear-gradient(rgba(32, 24, 10, 0.774), rgb(11, 2, 2) ), rgba(45, 33, 27, 0.592);
+color: rgb(53, 64, 64);
+border-radius: 20px;
+margin-bottom: 1vh;}
+.calculator{margin-left: auto;margin-right: auto;
+    background-color: rgb(50, 45, 45);
+border-radius: 20px;
+width: 80vw;
+height: 80vh;}

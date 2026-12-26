@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="calculator.css">
+</head>
+<body>
+<div class="calculator">
+  <div class="outpt">
+<input id="paron" readonly style="width: 99%; border-top-right-radius: 20px;border-top-left-radius: 10px ;background:radial-gradient(rgb(184, 182, 182), rgb(170, 158, 158), rgb(109, 119, 120)) ; color: rgb(53, 64, 64); height:4vh ; border-style: none;margin-top: 0vh; margin-bottom: 0px;"  >
+<p id="soal" style="height: 4.5vh; margin-top: 0px; font-size: 4vh;
+"></p>
+  </div>
+  <button type="button" class="but1" onclick="
+salad= 1
+paron.value= paron.value+salad;
+document.getElementById('paron').innerHTML= paron.value
+
+">1</button>
+
+<button type="button" class="but2" onclick="
+
+salad=2;
+ paron.value= paron.value+salad;;
+document.getElementById('paron').innerHTML= paron.value
+
+">2</button>
+<button type="button" class="but3" onclick="
+salad= 3;
+paron.value= paron.value+salad;
+document.getElementById('paron').innerHTML= paron.value
+
+">3</button>
+<br>
+<button type="button" class="but4" onclick="
+salad= 4;
+paron.value= paron.value+salad;
+document.getElementById('paron').innerHTML= paron.value
+
+">4</button>
+<button type="button" class="but5" onclick="
+salad= 5;
+paron.value= paron.value+salad;
+document.getElementById('paron').innerHTML= paron.value
+
+">5</button>
+<button type="button" class="but6" onclick="
+salad= 6;
+paron.value= paron.value+salad;
+document.getElementById('paron').innerHTML= paron.value
+
+">6</button>
+<br>
+<button type="button" class="but7" onclick="
+salad= 7;
+paron.value= paron.value+salad;
+document.getElementById('paron').innerHTML= paron.value
+
+">7</button>
+<button type="button" class="but8" onclick="
+salad= 8;
+paron.value= paron.value+salad;
+document.getElementById('paron').innerHTML= paron.value
+
+">8</button>
+<button type="button" class="but9" onclick="
+salad= 9;
+paron.value= paron.value+salad
+document.getElementById('paron').innerHTML= paron.value
+
+">9</button>
+<br>
+<button type="button" class="but0" onclick="
+salad= 0;
+paron.value= paron.value+salad
+document.getElementById('paron').innerHTML= paron.value
+
+">0</button>
+<button type="button" class="but11" onclick="
+salad='-';
+paron.value= paron.value+salad
+document.getElementById('paron').innerHTML= paron.value
+
+">-</button>
+<button type="button" class="but12" onclick="
+salad= '+';
+paron.value= paron.value+salad;
+paron.value= paron.value;
+document.getElementById('paron').innerHTML= paron.value
+
+">+</button>
+
+<br>
+<button type="button" class="but14"  onclick="
+salad= '*';
+paron.value= paron.value+salad
+document.getElementById('paron').innerHTML= paron.value
+">*</button>
+
+<button type="button" class="but13"  onclick="
+salad= '/';
+paron.value= paron.value+salad
+document.getElementById('paron').innerHTML= paron.value
+">/</button>
+
+<button class="somto" onclick="
+let sumto = paron.value;
+inNumbers = sumto.split(/[+ \-*/]/);
+newNumb = inNumbers.map(Str=>parseFloat(Str));
+ operator = sumto.match(/[+/*-]/g);
+
+ result= newNumb[0];
+ for (let index = 0; index < operator.length; index=index+1) {
+ summer= operator[index];
+ nextNumb = newNumb[index+1];
+if (summer ==='+') { result +=nextNumb};
+if (summer ==='-'){ result -=nextNumb};
+if (summer ==='*') { result *=nextNumb};
+if (summer ==='/'){ result /=nextNumb};
+ }
+
+
+
+//console.log(nextNumb);
+document.getElementById('soal').innerHTML= result
+">=</button>
+
+</div>
+<script>
+</script>
+</body>
+</html>
